@@ -4,6 +4,7 @@ import plotly.express as px
 
 # Title of the app
 st.title("Beautiful CSV Data Visualizer")
+st.caption("Created by Tanuj Jain | [Website](https://tanujs.in) | [GitHub](https://github.com/TANUJ0751) | [LinkedIn](https://www.linkedin.com/in/tanujjainprofile)")
 
 # Upload CSV file
 uploaded_file = st.file_uploader("Upload your CSV file", type=["csv"])
